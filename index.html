@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Nithin G N</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal work page, calm and practical, read by hiring managers in a minute
+   IDEA a steel thali: one plate, four compartments, each one an area of work
+   PICTURE a large thali drawn from above with the four areas served in it
+   COLOUR white plate ground, leaf green lead, turmeric accent, chilli red sparingly
+   TYPE Manrope 800 for titles, Manrope for text
+   LAYOUT laptop: title and links left, thali right; phone: title, thali, links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1914);--ink:light-dark(#14211b,#e9f0ec);--soft:light-dark(#4b5a53,#a9b8b0);--leaf:light-dark(#2f6a4f,#6fbf95);--leafbg:light-dark(#eaf3ee,#16271f);--tur:light-dark(#e3a008,#f2c14e);--chili:light-dark(#c2410c,#f08a5d);--line:light-dark(#d9e3dd,#25372e);--steel1:light-dark(#f4f6f7,#2a3430);--steel2:light-dark(#c9d1d6,#45524c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:var(--leaf);text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+.top b{font-weight:800;margin-right:auto}
+.top a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.top a:hover{color:var(--leaf)}
+</style>
+<nav class="top"><div class="wrap"><b>Nithin G N</b><a href="#work">Work</a><a href="#tools">Tools</a><a href="#papers">Papers</a><a href="#path">Experience</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:var(--leafbg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,52px);font-weight:800}
+.hero .role{font-size:19px;font-weight:700;color:var(--leaf);margin:12px 0 14px}
+.hero p{max-width:60ch;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
+.chips li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--leaf)}
+.btn.main{background:var(--leaf);color:var(--bg)}
+.btn.alt{color:var(--leaf)}
+.btn:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+.plate{aspect-ratio:1/1;width:100%;max-width:520px;margin-inline:auto}
+.plate svg{width:100%;height:100%;display:block}
+.plate text{font:700 15px Manrope,sans-serif;fill:var(--ink)}
+.plate .sm{font:500 12.5px Manrope,sans-serif;fill:var(--soft)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.plate{max-width:380px;order:2}.hero .txt{display:contents}.hero .head{order:1}.hero .rest{order:3}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div class="txt">
+    <div class="head">
+      <h1>Dr Nithin G N</h1>
+      <div class="role">Public health, behaviour change and programme monitoring · MPH, BAMS</div>
+    </div>
+    <div class="rest">
+      <p>I am an Ayurvedic physician turned public health practitioner, based in Bengaluru. I spent five years counselling patients with diabetes and hypertension in my own clinic, and now work on NCD prevention at Arogya World India Trust: designing interventions for women and street food vendors, running formative research and evaluations, and building the tools that show whether a programme is working.</p>
+      <ul class="chips"><li>COM-B and RE-AIM</li><li>Focus groups and mixed methods</li><li>Monitoring tools and dashboards</li><li>R, STATA, SPSS</li><li>Proposals and partnerships</li></ul>
+      <div class="btns"><a class="btn main" href="#work">See my work</a><a class="btn alt" href="https://www.linkedin.com/in/dr-nithin-g-n-868808218/">LinkedIn</a></div>
+    </div>
+  </div>
+  <div class="plate" role="img" aria-label="A steel thali with four compartments: behaviour change design, research and evaluation, monitoring tools, partnerships and proposals"><svg id="thali"></svg></div>
+</div></header>
+
+<style>
+.sec h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:8px}
+.sec .lede{color:var(--soft);max-width:66ch;margin:0 0 26px}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.area{border:1px solid var(--line);border-radius:16px;padding:22px 22px 8px;background:var(--bg)}
+.area h3{font-size:21px;font-weight:800;display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.case{border-top:1px solid var(--line);padding:12px 0}
+.case:first-of-type{border-top:0;padding-top:0}
+.case b{display:block;font-weight:700}
+.case span{color:var(--soft);font-size:15.5px}
+@media(max-width:820px){.areas{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="work"><div class="wrap">
+  <h2>What I work on</h2>
+  <p class="lede">Four kinds of work, served on one plate. Each item below is something I have designed, run or written myself, or had a major role in.</p>
+  <div class="areas" id="areas"></div>
+</div></section>
+
+<style>
+.tools{background:var(--leafbg)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.flow{display:grid;gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
+.flow li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.flow li::before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--leaf);color:var(--bg);display:grid;place-items:center;font-weight:800}
+.flow b{display:block}
+.flow span{color:var(--soft);font-size:15px}
+.checks{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.checks h3{font-size:19px;font-weight:800;margin-bottom:10px}
+.checks table{width:100%;border-collapse:collapse;font-size:15px}
+.checks td{padding:8px 4px;border-top:1px solid var(--line);vertical-align:top}
+.checks td:first-child{font-weight:700;white-space:nowrap;padding-right:12px}
+.note{font-size:13.5px;color:var(--soft);margin-top:12px}
+@media(max-width:820px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec tools" id="tools"><div class="wrap">
+  <h2>The Healthy Schools tracker</h2>
+  <p class="lede">Coordinators in a school diabetes-prevention programme used to report sessions by sending photos to WhatsApp groups, so nobody could tell whether a photo was reused or a coordinator was actually at the school. I replaced that with a simple web tool that checks each entry as it comes in.</p>
+  <div class="tgrid">
+    <ol class="flow">
+      <li><div><b>Coordinator logs the session</b><span>Photo, time, location, activity number and student count, from a phone.</span></div></li>
+      <li><div><b>The tool checks it</b><span>Doubtful entries are flagged automatically before anyone reviews them.</span></div></li>
+      <li><div><b>Partner manager reviews</b><span>Partner NGO managers approve or send back each entry.</span></div></li>
+      <li><div><b>Programme team sees it live</b><span>Dashboards show reach by school, partner and activity, with one-click reports for funders.</span></div></li>
+    </ol>
+    <div class="checks">
+      <h3>What gets flagged</h3>
+      <table><tbody id="checks"></tbody></table>
+      <div class="btns" style="margin-top:16px"><a class="btn main" href="https://drgnnithin96-gif.github.io/health-monitoring-demo/">Open the demo</a></div>
+      <p class="note">The demo uses made-up schools, names and photos. Field PIN for the demo: 1234.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.papers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.paper{border-left:4px solid var(--tur);padding:4px 0 4px 16px}
+.paper b{display:block;font-size:17.5px;line-height:1.35;margin-bottom:6px}
+.paper span{color:var(--soft);font-size:15px}
+@media(max-width:820px){.papers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="papers"><div class="wrap">
+  <h2>Published work</h2>
+  <p class="lede">Both papers came out of field work, one from our own programme evaluation.</p>
+  <div class="papers">
+    <div class="paper"><b>Empowering street food vendors on nutrition and healthy cooking practices in urban Bengaluru: a mixed-methods evaluation of a community-based intervention</b><span>Nithin G N, et al. International Journal of Community Medicine and Public Health, 2026, 13(5). First author.</span></div>
+    <div class="paper"><b>Prevalence and determinants of postpartum depression among rural and urban women in South India: a comparative cross-sectional study</b><span>Nithin G N, et al. International Journal of Community Medicine and Public Health, 2026, 13(4): 1994–1999.</span></div>
+  </div>
+</div></section>
+
+<style>
+.path{background:var(--leafbg)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:14px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0}
+.tl time{font-weight:700;color:var(--leaf);white-space:nowrap;font-size:15px}
+.tl b{display:block}
+.tl span{color:var(--soft);font-size:15.5px}
+.edu{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15.5px}
+.edu b{color:var(--ink)}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band sec path" id="path"><div class="wrap">
+  <h2>Where I have worked</h2>
+  <ol class="tl" id="tl"></ol>
+  <div class="edu"><span><b>MPH</b>, M. S. Ramaiah University of Applied Sciences, 2023 (CGPA 7.77, First Class)</span><span><b>BAMS</b>, Rajiv Gandhi University of Health Sciences, 2019</span><span><b>HTA certificate</b>, PGIMER Chandigarh</span><span><b>PG Diploma</b>, Project Management, IISDT</span></div>
+</div></section>
+
+<style>
+.contact .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+.contact h2{font-size:clamp(26px,3vw,36px);font-weight:800}
+.contact p{margin:6px 0 0;color:var(--soft)}
+.cl{display:grid;gap:4px;font-size:16px}
+.cl b{font-weight:700}
+footer{padding:18px max(5vw,16px);font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div><h2>Let's talk</h2><p>Open to roles in behaviour change, monitoring and evaluation, and public health programmes.</p></div>
+  <div class="cl"><span><b>Email</b> drgnnithin96@gmail.com</span><span><b>Phone</b> +91 72041 47925</span><span><b>LinkedIn</b> <a href="https://www.linkedin.com/in/dr-nithin-g-n-868808218/">dr-nithin-g-n-868808218</a></span></div>
+</div></section>
+<footer><div class="wrap"><span>Dr Nithin G N, Bengaluru</span><span>Work described here is from my roles at Arogya World India Trust, I-AIM and my own clinic.</span></div></footer>
+
+<script>
+{
+const AREAS=[
+ {t:"Behaviour change design",c:"var(--leaf)",items:[
+  ["Ahara–Arogya Sakhi","A three-touchpoint nutrition intervention for rural women near Bengaluru: the intergenerational cycle of nutrition, building a balanced plate, and salt, sugar and oil. Women practise with a plate marked with measured portions."],
+  ["NCD prevention training modules","Written for street food vendor training and for community nutrition sessions in Govandi, Mumbai, focused on practical changes in cooking, oil and salt."],
+  ["Medicine adherence calendar","For an anaemia trial with ICMR-NITM: a home calendar in Kannada with anaemia information and daily tick boxes that families filled in and field staff checked."]]},
+ {t:"Formative research and evaluation",c:"var(--tur)",items:[
+  ["Focus groups with rural women","Women already had good food knowledge, so knowledge was not the gap. We are rethinking the intervention around what actually holds change back."],
+  ["Vendor training evaluation","Mixed-methods evaluation with over 500 street food vendors, published as first author in 2026."],
+  ["21-day WhatsApp health challenge","Run in editions since 2025 and reaching over 3,000 people. Each edition is compared on baseline and endline data and the next one changes accordingly."]]},
+ {t:"Monitoring tools",c:"var(--chili)",items:[
+  ["MyThali measurement framework","Built on RE-AIM and COM-B, with separate scores for engagement and for behaviour change, so participation is not mistaken for change."],
+  ["Healthy Schools tracker","Session reporting with photo, time and location checks and partner review. A demo is shown below."],
+  ["Vendor training app and central MIS","QR registration, BP and glucose screening, monthly follow-up checklists, and dashboards by state, year and partner."]]},
+ {t:"Partnerships and proposals",c:"var(--soft)",items:[
+  ["HCLTech Grant","Had a major role in developing Arogya World's proposal, now among the final 10 of over 10,200 applications."],
+  ["Other proposals","Developed proposals and concept notes for DIV, Together Women Rise, the Michael & Susan Dell Foundation, the TEEEM Foundation and the Conservation, Food & Health Foundation."],
+  ["Partners","Work with partner NGOs, a national street vendor association and corporate CSR funders."]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById("areas").innerHTML=AREAS.map(a=>`<div class="area"><h3><span class="dot" style="background:${a.c}"></span>${esc(a.t)}</h3>${a.items.map(i=>`<div class="case"><b>${esc(i[0])}</b><span>${esc(i[1])}</span></div>`).join("")}</div>`).join("");
+
+const CHECKS=[["Distance","Logged more than 150 m from the school"],["Duration","Session shorter than 30 minutes"],["Photo","Same photo used before"],["Count","More students than enrolled"],["Gap","Next activity less than 15 days after the last"]];
+document.getElementById("checks").innerHTML=CHECKS.map(c=>`<tr><td>${esc(c[0])}</td><td>${esc(c[1])}</td></tr>`).join("");
+
+const TL=[["Oct 2024 – now","Manager, Program Implementation and Strategic Relations","Arogya World India Trust, Bengaluru. NCD prevention programmes, monitoring systems, evaluation and proposals."],["Feb – Jul 2026","Business Development (part-time)","Shabd AI, an AI language start-up incubated at IIM Bangalore. Set up the CRM and outreach tracking."],["Oct 2023 – Sep 2024","Senior Research Fellow","I-AIM Healthcare Centre (CCRAS). Ran a CCRAS clinical study on anaemia and coordinated a second anaemia trial with ICMR-NITM."],["Jan – May 2023","Program Intern, Digital Health","Swasti Health Catalyst. Monitoring framework and dashboard for a tele-counselling programme."],["Jun 2019 – Sep 2024","Founder and Physician","Pranamruta Ayurveda, Bengaluru. Lifestyle counselling for patients with diabetes and hypertension, and free NCD screening camps."]];
+document.getElementById("tl").innerHTML=TL.map(r=>`<li><time>${esc(r[0])}</time><div><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div></li>`).join("");
+
+const s=document.getElementById("thali");
+const LAB=[["Behaviour","change design","var(--leaf)"],["Research and","evaluation","var(--tur)"],["Monitoring","tools","var(--chili)"],["Partnerships","and proposals","var(--soft)"]];
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const cx=W/2,cy=H/2,R=Math.min(W,H)/2-8,r=R*0.40,ring=R*0.80;
+ let g=`<defs><radialGradient id="st" cx="38%" cy="32%" r="80%"><stop offset="0" stop-color="var(--steel1)"/><stop offset="1" stop-color="var(--steel2)"/></radialGradient></defs>`;
+ g+=`<ellipse cx="${cx+6}" cy="${cy+10}" rx="${R}" ry="${R}" fill="#000" opacity=".08"/>`;
+ g+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#st)" stroke="var(--steel2)" stroke-width="2"/>`;
+ g+=`<circle cx="${cx}" cy="${cy}" r="${R*0.9}" fill="none" stroke="var(--steel2)" stroke-width="1.5" opacity=".7"/>`;
+ const ang=[-Math.PI*0.75,-Math.PI*0.25,Math.PI*0.25,Math.PI*0.75];
+ ang.forEach((a,i)=>{const x=cx+Math.cos(a)*R*0.52,y=cy+Math.sin(a)*R*0.52,k=R*0.27;
+  g+=`<circle cx="${x+3}" cy="${y+4}" r="${k}" fill="#000" opacity=".10"/><circle cx="${x}" cy="${y}" r="${k}" fill="var(--steel1)" stroke="var(--steel2)" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${k*0.78}" fill="${LAB[i][2]}" opacity=".9"/><circle cx="${x-k*0.25}" cy="${y-k*0.3}" r="${k*0.18}" fill="#fff" opacity=".25"/>`;
+  const ty=y+(y<cy?-k-12:k+20);
+  g+=`<text x="${x}" y="${ty-(y<cy?16:0)}" text-anchor="middle">${LAB[i][0]}</text><text x="${x}" y="${ty+(y<cy?0:16)}" text-anchor="middle">${LAB[i][1]}</text>`;});
+ g+=`<circle cx="${cx}" cy="${cy}" r="${r*0.62}" fill="var(--steel1)" stroke="var(--steel2)" stroke-width="2"/><text x="${cx}" y="${cy-4}" text-anchor="middle">NCD</text><text class="sm" x="${cx}" y="${cy+14}" text-anchor="middle">prevention</text>`;
+ s.innerHTML=g;};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+</body>
+</html>
